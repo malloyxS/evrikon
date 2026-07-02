@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Домашние задания | ЛК Эврикон</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="../../css/lk.css">
+</head>
+<body>
+    <header class="lk-header" id="lk-header"></header>
+    <div class="lk-layout">
+        <aside class="lk-sidebar" id="lk-sidebar"></aside>
+        <main class="lk-main">
+            <h1 class="page-title">Домашние задания</h1>
+            <p class="page-subtitle">Статусы проверки и сроки сдачи</p>
+            <div class="card" style="overflow-x:auto">
+                <table class="hw-table">
+                    <thead>
+                        <tr>
+                            <th>Курс / занятие</th>
+                            <th>Задание</th>
+                            <th>Срок</th>
+                            <th>Статус</th>
+                            <th></th>
+                        </tr>
+                    </thead>
+                    <tbody id="hwTableBody"></tbody>
+                </table>
+            </div>
+        </main>
+    </div>
+    <script src="../../js/core/config.js"></script>
+    <script src="../../js/core/utils.js"></script>
+    <script src="../../js/core/api.js"></script>
+    <script src="../../js/core/auth.js"></script>
+    <script src="../../js/core/layout.js"></script>
+    <script src="../../js/pages/homework.js"></script>
+</body>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Материалы | ЛК Эврикон</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="../../css/lk.css">
+</head>
+<body>
+    <header class="lk-header" id="lk-header"></header>
+    <div class="lk-layout">
+        <aside class="lk-sidebar" id="lk-sidebar"></aside>
+        <main class="lk-main">
+            <h1 class="page-title">Материалы</h1>
+            <p class="page-subtitle">Все файлы курсов по папкам занятий</p>
+            <div class="filter-tabs">
+                <button type="button" class="filter-tab active" data-filter="all">Все</button>
+                <button type="button" class="filter-tab" data-filter="notes">Конспекты</button>
+                <button type="button" class="filter-tab" data-filter="extra">Доп. материалы</button>
+                <button type="button" class="filter-tab" data-filter="recordings">Записи</button>
+            </div>
+            <div class="card" id="materialsList"></div>
+        </main>
+    </div>
+    <script src="../../js/core/config.js"></script>
+    <script src="../../js/core/utils.js"></script>
+    <script src="../../js/core/api.js"></script>
+    <script src="../../js/core/auth.js"></script>
+    <script src="../../js/core/layout.js"></script>
+    <script src="../../js/pages/materials.js"></script>
+</body>
+</html>

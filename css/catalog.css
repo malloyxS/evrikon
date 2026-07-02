@@ -1,0 +1,120 @@
+/* Catalog page — shared layout in marketing.css */
+
+.courses {
+    padding: 60px 0;
+}
+
+.courses .section__title {
+    font-size: 2rem;
+    margin-bottom: 40px;
+}
+
+.courses__grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 30px;
+}
+
+.course__card {
+    background-color: var(--dark-secondary);
+    border-radius: var(--border-radius);
+    overflow: hidden;
+    transition: transform 0.3s ease;
+    border: 1px solid rgba(148, 163, 184, 0.1);
+    display: flex;
+    flex-direction: column;
+}
+
+.course__card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 28px rgba(109, 40, 217, 0.25);
+    border-color: rgba(109, 40, 217, 0.35);
+}
+
+.course__image {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.course__content {
+    padding: 25px;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.course__badge {
+    display: inline-block;
+    padding: 4px 10px;
+    background-color: var(--primary-color);
+    color: white;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+    width: fit-content;
+}
+
+.course__title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.course__description {
+    color: var(--text-secondary);
+    margin-bottom: 20px;
+    flex-grow: 1;
+}
+
+.course__details {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.detail__item {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+}
+
+.detail__icon {
+    width: 16px;
+    height: 16px;
+    fill: var(--text-secondary);
+}
+
+.course__price {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--accent-color);
+    margin-bottom: 20px;
+}
+
+.course__price span {
+    font-size: 1rem;
+    color: var(--text-secondary);
+    text-decoration: line-through;
+    margin-left: 10px;
+}
+
+@media (max-width: 768px) {
+    .courses__grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    .courses .section__title {
+        font-size: 1.5rem;
+    }
+
+    .course__title {
+        font-size: 1.3rem;
+    }
+}

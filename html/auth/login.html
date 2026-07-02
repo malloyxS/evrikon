@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Вход | Эврикон</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../css/auth.css">
+</head>
+<body class="auth-page">
+    <div class="auth-container">
+        <div class="auth-card">
+            <div class="auth-logo"><span>Эври</span>кон</div>
+            <p class="auth-subtitle">Личный кабинет ученика</p>
+
+            <div class="auth-tabs">
+                <button type="button" class="auth-tab active" data-panel="panel-login">Вход</button>
+                <button type="button" class="auth-tab" data-panel="panel-register">Регистрация</button>
+            </div>
+
+            <div id="authError" class="auth-error"></div>
+            <div id="authSuccess" class="auth-success"></div>
+
+            <div id="panel-login" class="auth-panel active">
+                <form id="loginForm">
+                    <div class="form-group">
+                        <label for="loginInput">Логин или email</label>
+                        <input type="text" id="loginInput" class="form-control" required autocomplete="username">
+                    </div>
+                    <div class="form-group">
+                        <label for="loginPassword">Пароль</label>
+                        <input type="password" id="loginPassword" class="form-control" required>
+                    </div>
+                    <button type="submit" class="btn btn--primary">Войти</button>
+                </form>
+                <button type="button" class="auth-link" id="showForgot">Забыли пароль?</button>
+            </div>
+
+            <div id="panel-register" class="auth-panel">
+                <form id="registerForm">
+                    <div class="form-group">
+                        <label for="regLastName">Фамилия</label>
+                        <input type="text" id="regLastName" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="regFirstName">Имя</label>
+                        <input type="text" id="regFirstName" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="regEmail">Email</label>
+                        <input type="email" id="regEmail" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="regGrade">Класс / год обучения</label>
+                        <input type="text" id="regGrade" class="form-control" placeholder="11 класс">
+                    </div>
+                    <div class="form-group">
+                        <label for="regPassword">Пароль</label>
+                        <input type="password" id="regPassword" class="form-control" required minlength="6">
+                    </div>
+                    <div class="form-group">
+                        <label for="regPasswordConfirm">Повторите пароль</label>
+                        <input type="password" id="regPasswordConfirm" class="form-control" required>
+                    </div>
+                    <button type="submit" class="btn btn--primary">Зарегистрироваться</button>
+                </form>
+            </div>
+
+            <div id="panel-forgot" class="auth-panel">
+                <form id="forgotForm">
+                    <div class="form-group">
+                        <label for="forgotEmail">Email</label>
+                        <input type="email" id="forgotEmail" class="form-control" required>
+                    </div>
+                    <button type="submit" class="btn btn--primary">Восстановить пароль</button>
+                </form>
+                <button type="button" class="auth-link" id="backToLogin">← Назад ко входу</button>
+            </div>
+
+            <div class="auth-demo">
+                Ученик: <code>student@evrikon.ru</code> / <code>demo123</code><br>
+                Админ: <code>admin</code> / <code>32218244</code>
+            </div>
+        </div>
+    </div>
+
+    <script src="../../js/core/config.js"></script>
+    <script src="../../js/core/utils.js"></script>
+    <script src="../../js/core/api.js"></script>
+    <script src="../../js/core/auth.js"></script>
+    <script src="../../js/pages/auth.js"></script>
+</body>
+</html>

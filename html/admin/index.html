@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Админ-панель | Эврикон</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="../../css/lk.css">
+    <link rel="stylesheet" href="../../css/admin.css">
+</head>
+<body>
+    <header class="lk-header">
+        <div class="container header__inner admin-header">
+            <a href="/" class="logo"><span class="logo__text">Эври</span>кон — Админ</a>
+            <nav class="admin-nav" id="adminNav">
+                <button type="button" class="admin-nav__btn active" data-section="teachers">Преподаватели</button>
+                <button type="button" class="admin-nav__btn" data-section="students">Ученики</button>
+                <button type="button" class="admin-nav__btn" data-section="homework">ДЗ на проверке</button>
+                <button type="button" class="admin-nav__btn" data-section="tests">Тесты (текст)</button>
+                <button type="button" class="admin-nav__btn" data-section="courses">Курсы</button>
+            </nav>
+            <div class="admin-header__user">
+                <span id="adminName"></span>
+                <button type="button" class="btn btn--outline btn--sm" id="logoutAdmin">Выйти</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="container admin-main">
+        <section id="section-teachers" class="admin-section active">
+            <div class="section-header">
+                <h1 class="page-title">Преподаватели</h1>
+            </div>
+            <p class="page-subtitle">Регистрация и управление аккаунтами преподавателей</p>
+
+            <div class="card admin-form-card">
+                <h2 class="section-title">Добавить преподавателя</h2>
+                <form id="teacherForm" class="admin-form-grid">
+                    <div class="form-group">
+                        <label>Логин *</label>
+                        <input type="text" name="username" class="form-control" required autocomplete="off">
+                    </div>
+                    <div class="form-group">
+                        <label>Email *</label>
+                        <input type="email" name="email" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Пароль *</label>
+                        <input type="password" name="password" class="form-control" required minlength="6">
+                    </div>
+                    <div class="form-group">
+                        <label>Фамилия *</label>
+                        <input type="text" name="lastName" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Имя *</label>
+                        <input type="text" name="firstName" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Отчество</label>
+                        <input type="text" name="patronymic" class="form-control">
+                    </div>
+                    <div class="form-group">
+                        <label>Телефон</label>
+                        <input type="tel" name="phone" class="form-control">
+                    </div>
+                    <div class="form-group admin-form-actions">
+                        <button type="submit" class="btn btn--primary">Зарегистрировать</button>
+                    </div>
+                </form>
+                <p id="teacherFormError" class="admin-form-error"></p>
+            </div>
+
+            <div class="card" style="margin-top:24px">
+                <h2 class="section-title">Список преподавателей</h2>
+                <div id="teachersList" class="teachers-table-wrap">
+                    <p class="empty-state">Загрузка…</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="section-students" class="admin-section">
+            <h1 class="page-title">Ученики</h1>
+            <p class="page-subtitle">Запись на курсы и управление подпиской</p>
+            <div id="studentsAdmin" class="card" style="padding:20px">
+                <p class="empty-state">Загрузка…</p>
+            </div>
+        </section>
+
+        <section id="section-homework" class="admin-section">
+            <h1 class="page-title">Домашние задания</h1>
+            <p class="page-subtitle">Работы, ожидающие проверки</p>
+            <div id="pendingHw"></div>
+        </section>
+
+        <section id="section-tests" class="admin-section">
+            <h1 class="page-title">Текстовые ответы в тестах</h1>
+            <p class="page-subtitle">Проверка открытых вопросов</p>
+            <div id="pendingTests"></div>
+        </section>
+
+        <section id="section-courses" class="admin-section">
+            <h1 class="page-title">Курсы</h1>
+            <p class="page-subtitle">Создание и редактирование контента</p>
+            <div style="margin-bottom:16px">
+                <button type="button" class="btn btn--primary" id="btnNewCourse">+ Новый курс</button>
+            </div>
+            <div class="admin-grid" id="coursesAdmin"></div>
+            <div id="courseEditor" class="card" style="margin-top:24px;padding:20px;display:none"></div>
+        </section>
+    </main>
+
+    <script src="../../js/core/config.js"></script>
+    <script src="../../js/core/utils.js"></script>
+    <script src="../../js/core/api.js"></script>
+    <script src="../../js/core/auth.js"></script>
+    <script src="../../js/core/layout.js"></script>
+    <script src="../../js/pages/admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Курс | ЛК Эврикон</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="../../css/lk.css">
+</head>
+<body>
+    <header class="lk-header" id="lk-header"></header>
+    <div class="lk-layout">
+        <aside class="lk-sidebar" id="lk-sidebar"></aside>
+        <main class="lk-main">
+            <a href="dashboard.html" class="btn btn--outline btn--sm" style="margin-bottom:16px">← Назад</a>
+            <h1 class="page-title" id="courseTitle">Курс</h1>
+            <p class="page-subtitle">Прогресс: <span id="courseProgress">0%</span></p>
+            <div class="progress-bar" style="margin-bottom:24px"><div class="progress-bar__fill" style="width:0"></div></div>
+            <div id="modulesContainer"></div>
+        </main>
+    </div>
+    <script src="../../js/core/config.js"></script>
+    <script src="../../js/core/utils.js"></script>
+    <script src="../../js/core/api.js"></script>
+    <script src="../../js/core/auth.js"></script>
+    <script src="../../js/core/layout.js"></script>
+    <script src="../../js/pages/course.js"></script>
+</body>
+</html>

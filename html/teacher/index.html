@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Кабинет преподавателя | Эврикон</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="../../css/lk.css">
+    <link rel="stylesheet" href="../../css/admin.css">
+</head>
+<body>
+    <header class="lk-header" id="teacherHeader"></header>
+
+    <main class="container admin-main">
+        <p class="page-subtitle" id="teacherWelcome"></p>
+
+        <div class="admin-stats" id="teacherStats"></div>
+
+        <nav class="admin-nav" style="margin:24px 0">
+            <button type="button" class="admin-nav__btn active" data-tab="hw">Домашние задания</button>
+            <button type="button" class="admin-nav__btn" data-tab="tests">Текстовые ответы</button>
+            <button type="button" class="admin-nav__btn" data-tab="courses">Курсы</button>
+        </nav>
+
+        <div id="tab-hw">
+            <h2 class="section-title">Работы на проверке</h2>
+            <div id="teacherPendingHw"></div>
+        </div>
+        <div id="tab-tests" style="display:none">
+            <h2 class="section-title">Текстовые ответы в тестах</h2>
+            <div id="teacherPendingTests"></div>
+        </div>
+        <div id="tab-courses" style="display:none">
+            <h2 class="section-title">Курсы платформы</h2>
+            <div class="admin-grid" id="teacherCourses"></div>
+        </div>
+
+        <button type="button" class="btn btn--outline" id="teacherLogout" style="margin-top:32px">Выйти</button>
+    </main>
+
+    <script src="../../js/core/config.js"></script>
+    <script src="../../js/core/utils.js"></script>
+    <script src="../../js/core/api.js"></script>
+    <script src="../../js/core/auth.js"></script>
+    <script src="../../js/core/layout.js"></script>
+    <script src="../../js/pages/teacher.js"></script>
+</body>
+</html>

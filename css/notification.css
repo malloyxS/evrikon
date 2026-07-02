@@ -1,0 +1,206 @@
+/* Notification Styles */
+.notification {
+    position: fixed;
+    top: -100%;
+    left: 0;
+    right: 0;
+    background: linear-gradient(135deg, #6d28d9 0%, #5b21b6 100%);
+    color: white;
+    padding: 15px 20px;
+    box-shadow: 0 4px 15px rgba(109, 40, 217, 0.3);
+    z-index: 10000;
+    transition: top 0.5s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+    border-bottom: 2px solid rgba(255, 255, 255, 0.1);
+}
+
+.notification.active {
+    top: 0;
+}
+
+.notification-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.notification-close {
+    cursor: pointer;
+    font-size: 22px;
+    font-weight: bold;
+    margin-right: 15px;
+    transition: all 0.3s ease;
+    background: rgba(255, 255, 255, 0.2);
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 1;
+}
+
+.notification-close:hover {
+    background: rgba(255, 255, 255, 0.3);
+    transform: scale(1.1);
+}
+
+.notification-content p {
+    margin: 0;
+    font-weight: 500;
+    font-size: 16px;
+    flex: 1;
+    text-align: center;
+}
+
+.notification-btn {
+    background: white;
+    color: #6d28d9;
+    padding: 10px 20px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    min-width: 180px;
+    text-align: center;
+}
+
+.notification-btn:hover {
+    background: #f8f9fa;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    color: #5b21b6;
+}
+
+/* Анимация появления */
+@keyframes slideInDown {
+    from {
+        transform: translateY(-100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+.notification.active {
+    animation: slideInDown 0.5s ease-out;
+}
+
+/* Адаптивность для мобильных устройств */
+@media (max-width: 768px) {
+    .notification {
+        padding: 12px 15px;
+    }
+    
+    .notification-content {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+        padding: 0 15px;
+    }
+    
+    .notification-close {
+        position: absolute;
+        top: 10px;
+        right: 15px;
+        margin: 0;
+    }
+    
+    .notification-content p {
+        margin-top: 5px;
+        font-size: 14px;
+        text-align: center;
+        padding: 0 25px;
+    }
+    
+    .notification-btn {
+        min-width: 160px;
+        padding: 8px 16px;
+        font-size: 14px;
+        margin-bottom: 5px;
+    }
+}
+
+@media (max-width: 480px) {
+    .notification-content p {
+        font-size: 13px;
+        padding: 0 15px;
+    }
+    
+    .notification-btn {
+        min-width: 140px;
+        padding: 7px 14px;
+        font-size: 13px;
+    }
+    
+    .notification-close {
+        top: 8px;
+        right: 10px;
+        width: 25px;
+        height: 25px;
+        font-size: 18px;
+    }
+}
+
+/* Дополнительные стили для темной темы */
+@media (prefers-color-scheme: dark) {
+    .notification {
+        background: linear-gradient(135deg, #5b21b6 0%, #4c1d95 100%);
+        border-bottom: 2px solid rgba(255, 255, 255, 0.05);
+    }
+    
+    .notification-btn {
+        background: #e2e8f0;
+        color: #5b21b6;
+    }
+    
+    .notification-btn:hover {
+        background: #f1f5f9;
+        color: #4c1d95;
+    }
+}
+
+/* Анимация закрытия */
+.notification.closing {
+    animation: slideOutUp 0.4s ease-in forwards;
+}
+
+@keyframes slideOutUp {
+    from {
+        transform: translateY(0);
+        opacity: 1;
+    }
+    to {
+        transform: translateY(-100%);
+        opacity: 0;
+    }
+}
+
+/* Индикатор таймера */
+.notification-timer {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    height: 3px;
+    background: rgba(255, 255, 255, 0.3);
+    width: 100%;
+    transform-origin: left;
+    animation: timer 5s linear forwards;
+}
+
+@keyframes timer {
+    from {
+        transform: scaleX(1);
+    }
+    to {
+        transform: scaleX(0);
+    }
+}

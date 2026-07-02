@@ -1,0 +1,107 @@
+.admin-header {
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.admin-header__user {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-left: auto;
+}
+
+.admin-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.admin-nav__btn {
+    padding: 8px 16px;
+    border: 1px solid var(--border-color);
+    background: transparent;
+    color: var(--text-color);
+    border-radius: var(--border-radius);
+    cursor: pointer;
+    font-family: inherit;
+    font-weight: 500;
+    transition: all 0.2s;
+}
+
+.admin-nav__btn:hover,
+.admin-nav__btn.active {
+    background: var(--primary-color);
+    border-color: var(--primary-color);
+    color: #fff;
+}
+
+.admin-main {
+    padding: 32px 20px 48px;
+}
+
+.admin-section {
+    display: none;
+}
+
+.admin-section.active {
+    display: block;
+}
+
+.admin-form-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 16px;
+    margin-top: 16px;
+}
+
+.admin-form-actions {
+    grid-column: 1 / -1;
+}
+
+.admin-form-error {
+    color: var(--danger-color);
+    margin-top: 12px;
+    font-size: 0.9rem;
+}
+
+.admin-form-error:empty {
+    display: none;
+}
+
+.teachers-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 16px;
+}
+
+.teachers-table th,
+.teachers-table td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.teachers-table th {
+    color: var(--text-secondary);
+    font-weight: 500;
+    font-size: 0.85rem;
+}
+
+.status-active {
+    color: var(--success-color);
+}
+
+.status-inactive {
+    color: var(--danger-color);
+}
+
+@media (max-width: 768px) {
+    .admin-nav {
+        width: 100%;
+        order: 3;
+    }
+    .teachers-table th:nth-child(4),
+    .teachers-table td:nth-child(4) {
+        display: none;
+    }
+}

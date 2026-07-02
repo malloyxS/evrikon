@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Профиль | ЛК Эврикон</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="../../css/lk.css">
+</head>
+<body>
+    <header class="lk-header" id="lk-header"></header>
+    <div class="lk-layout">
+        <aside class="lk-sidebar" id="lk-sidebar"></aside>
+        <main class="lk-main">
+            <h1 class="page-title">Профиль</h1>
+            <p class="page-subtitle">Личные данные и подписка</p>
+            <div class="card" id="subInfo" style="margin-bottom:24px"></div>
+            <form id="profileForm" class="card">
+                <div class="form-group">
+                    <label>Фамилия</label>
+                    <input type="text" name="lastName" class="form-control" required>
+                </div>
+                <div class="form-group">
+                    <label>Имя</label>
+                    <input type="text" name="firstName" class="form-control" required>
+                </div>
+                <div class="form-group">
+                    <label>Отчество</label>
+                    <input type="text" name="patronymic" class="form-control">
+                </div>
+                <div class="form-group">
+                    <label>Email</label>
+                    <input type="email" name="email" class="form-control" disabled>
+                </div>
+                <div class="form-group">
+                    <label>Телефон</label>
+                    <input type="tel" name="phone" class="form-control">
+                </div>
+                <div class="form-group">
+                    <label>Класс / год обучения</label>
+                    <input type="text" name="grade" class="form-control">
+                </div>
+                <button type="submit" class="btn btn--primary">Сохранить</button>
+            </form>
+            <form id="passwordForm" class="card" style="margin-top:24px">
+                <h2 class="section-title">Смена пароля</h2>
+                <div class="form-group">
+                    <label>Текущий пароль</label>
+                    <input type="password" name="currentPassword" class="form-control" required autocomplete="current-password">
+                </div>
+                <div class="form-group">
+                    <label>Новый пароль</label>
+                    <input type="password" name="newPassword" class="form-control" required minlength="6" autocomplete="new-password">
+                </div>
+                <button type="submit" class="btn btn--outline">Изменить пароль</button>
+            </form>
+        </main>
+    </div>
+    <script src="../../js/core/config.js"></script>
+    <script src="../../js/core/utils.js"></script>
+    <script src="../../js/core/api.js"></script>
+    <script src="../../js/core/auth.js"></script>
+    <script src="../../js/core/layout.js"></script>
+    <script src="../../js/pages/profile.js"></script>
+</body>
+</html>

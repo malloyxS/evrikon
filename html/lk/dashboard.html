@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Главная | ЛК Эврикон</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="../../css/lk.css">
+</head>
+<body>
+    <header class="lk-header" id="lk-header"></header>
+    <div class="lk-layout">
+        <aside class="lk-sidebar" id="lk-sidebar"></aside>
+        <main class="lk-main">
+            <h1 class="page-title" id="greeting">Добро пожаловать!</h1>
+            <p class="page-subtitle">Ваши курсы и ближайшие занятия</p>
+            <div id="subscriptionBlock"></div>
+            <section class="card" style="margin-top:24px">
+                <div class="section-header">
+                    <h2 class="section-title">Мои курсы</h2>
+                </div>
+                <div class="card-grid" id="coursesGrid"></div>
+            </section>
+            <section class="card" style="margin-top:24px">
+                <div class="section-header">
+                    <h2 class="section-title">Доступные курсы</h2>
+                </div>
+                <p class="page-subtitle" style="margin-bottom:16px">Запишитесь на курс при активной подписке</p>
+                <div class="card-grid" id="catalogGrid"></div>
+            </section>
+            <section class="card" style="margin-top:24px">
+                <div class="section-header">
+                    <h2 class="section-title">Ближайшие занятия</h2>
+                    <a href="schedule.html" class="btn btn--outline btn--sm">Расписание</a>
+                </div>
+                <ul class="lesson-list" id="upcomingLessons"></ul>
+            </section>
+        </main>
+    </div>
+    <script src="../../js/core/config.js"></script>
+    <script src="../../js/core/utils.js"></script>
+    <script src="../../js/core/api.js"></script>
+    <script src="../../js/core/auth.js"></script>
+    <script src="../../js/core/layout.js"></script>
+    <script src="../../js/pages/dashboard.js"></script>
+</body>
+</html>

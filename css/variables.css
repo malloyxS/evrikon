@@ -1,0 +1,23 @@
+:root {
+    --primary-color: #7c3aed;
+    --primary-hover: #6d28d9;
+    --primary-glow: rgba(124, 58, 237, 0.45);
+    --dark-bg: #070b14;
+    --dark-secondary: #111827;
+    --dark-card: #1a2236;
+    --dark-tertiary: #243049;
+    --text-color: #f1f5f9;
+    --text-secondary: #94a3b8;
+    --accent-color: #fbbf24;
+    --accent-hover: #f59e0b;
+    --success-color: #22c55e;
+    --danger-color: #ef4444;
+    --border-color: rgba(148, 163, 184, 0.12);
+    --border-radius: 12px;
+    --border-radius-lg: 20px;
+    --shadow-card: 0 8px 32px rgba(0, 0, 0, 0.35);
+    --shadow-glow: 0 0 40px var(--primary-glow);
+    --sidebar-width: 260px;
+    --header-height: 72px;
+    --font-display: 'Montserrat', system-ui, sans-serif;
+}
